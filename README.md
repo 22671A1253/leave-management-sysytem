@@ -2,7 +2,7 @@
 This project is a full-stack web application built using FastAPI, PostgreSQL, and Streamlit.
 It allows employees to apply for leave and admins to manage and approve requests efficiently.
 
-## ❗ Problem Statement (1:00 – 3:00)
+## ❗ Problem Statement 
 
 In many organizations, leave management is still handled manually or through inefficient systems.
 
@@ -15,7 +15,7 @@ Solution:
 
 LeaveFlow automates the entire leave process with proper validation, role-based access, and real-time tracking.
 
-## ⚙️ Project Overview (3:00 – 5:00)
+## ⚙️ Project Overview 
 Key Features:
 Employee Registration
 Apply for Leave
