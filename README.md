@@ -32,7 +32,8 @@ Request is marked as "Pending"
 Admin reviews request
 Admin approves or rejects
 Status is updated
-## 🧰 Tech Stack (5:00 – 7:00)
+
+## 🧰 Tech Stack 
 Technology	Purpose
 FastAPI	Backend API development
 Pydantic	Data validation
@@ -45,6 +46,7 @@ Pydantic → Strong validation
 SQLAlchemy → Easy database handling
 PostgreSQL → Reliable and scalable DB
 Streamlit → Simple UI for quick development
+
 ## 🗄️ Database Design
 # Tables:
 Employees Table:
