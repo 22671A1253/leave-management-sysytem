@@ -72,7 +72,7 @@ Separation of employee and leave data
 Efficient querying
 Maintain data integrity using foreign keys
 
-## 🔗 Backend API Demo
+## 🔗 Backend API
 # API Endpoints:
 # Employee APIs:
 POST /employees/ → Register employee
@@ -111,14 +111,14 @@ Email must be unique
 Leave type must be valid
 Reason cannot be empty
 
-## 💻 Frontend Demo 
+## 💻 Frontend
 # Streamlit Features:
 Dashboard with statistics
 Apply leave form
 View leave requests
 Edit/Delete pending requests
 Admin panel for approval
-# Demo Flow:
+# work Flow:
 Register employee
 Apply leave
 View request
